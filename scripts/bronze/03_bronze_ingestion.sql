@@ -104,7 +104,7 @@ FROM (
 FILE_FORMAT = (FORMAT_NAME = 'cdp_analytics_db.bronze.csv_file_format')
 ON_ERROR = 'CONTINUE';
 
-SELECT COUNT(*) FROM cdp_analytics_db.bronze.raw_orders; --verify the records
+SELECT COUNT(*) FROM cdp_analytics_db.bronze.raw_order_items; --verify the records
 
 
 -- ============================================================
