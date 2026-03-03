@@ -1,0 +1,79 @@
+[0m15:34:31.470013 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECC0CC0EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECBEB096D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECC1931E50>]}
+
+
+============================== 15:34:31.475479 | 5f6045da-4b5b-4951-a2e1-c7b2830440fa ==============================
+[0m15:34:31.475479 [info ] [MainThread]: Running with dbt=1.11.6
+[0m15:34:31.476387 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\popab\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init cdp_analytics_dbt', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:34:31.522212 [debug] [MainThread]: Starter project path: C:\Users\popab\anaconda3\Lib\site-packages\dbt\include\starter_project
+[0m15:34:31.555249 [info ] [MainThread]: 
+Your new dbt project "cdp_analytics_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:34:31.556049 [info ] [MainThread]: Setting up your profile.
+[0m15:34:41.690802 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:34:41.691426 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:34:41.691904 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:41:40.556123 [info ] [MainThread]: Profile cdp_analytics_dbt written to C:\Users\popab\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:41:40.559105 [debug] [MainThread]: Command `dbt init` succeeded at 15:41:40.558265 after 429.29 seconds
+[0m15:41:40.559777 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECC688BA80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECC1EE2690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECC68F88D0>]}
+[0m15:41:40.560535 [debug] [MainThread]: Flushing usage events
+[0m15:41:41.098274 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:42:14.587685 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001780C9D0EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001780A8396D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001780D641E50>]}
+
+
+============================== 15:42:14.591882 | 6fa13553-27f7-4b32-9895-db52973df73a ==============================
+[0m15:42:14.591882 [info ] [MainThread]: Running with dbt=1.11.6
+[0m15:42:14.592514 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\popab\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:42:14.613810 [info ] [MainThread]: dbt version: 1.11.6
+[0m15:42:14.614356 [info ] [MainThread]: python version: 3.13.5
+[0m15:42:14.614769 [info ] [MainThread]: python path: C:\Users\popab\anaconda3\python.exe
+[0m15:42:14.615244 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:42:15.771350 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:42:15.771874 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:42:15.772270 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:42:15.854011 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.duckdb'
+[0m15:42:15.855883 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.duckdb'
+[0m15:42:15.856574 [info ] [MainThread]: Using profiles dir at C:\Users\popab\.dbt
+[0m15:42:15.857026 [info ] [MainThread]: Using profiles.yml file at C:\Users\popab\.dbt\profiles.yml
+[0m15:42:15.857507 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\popab\OneDrive\Desktop\cdp-analytics-platform\dbt_project.yml
+[0m15:42:15.858048 [info ] [MainThread]: Configuration:
+[0m15:42:15.858489 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:42:15.858902 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:42:15.859295 [info ] [MainThread]: Required dependencies:
+[0m15:42:15.859684 [debug] [MainThread]: Executing "git --help"
+[0m15:42:15.898564 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:42:15.899403 [debug] [MainThread]: STDERR: "b''"
+[0m15:42:15.899839 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:42:15.900345 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:42:15.900837 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m15:42:15.901286 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "finance_ml_demo", target "dev" invalid: Runtime Error
+    Could not find adapter type duckdb!
+
+Runtime Error
+  Credentials in profile "saas_finance_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type duckdb!
+
+
+[0m15:42:15.901824 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\popab\OneDrive\Desktop\cdp-analytics-platform\dbt_project.yml> not found
+
+[0m15:42:15.903129 [debug] [MainThread]: Command `dbt debug` failed at 15:42:15.902988 after 1.49 seconds
+[0m15:42:15.903516 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017812699A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000178126BA210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017812605370>]}
+[0m15:42:15.903995 [debug] [MainThread]: Flushing usage events
+[0m15:42:16.382809 [debug] [MainThread]: An error was encountered while trying to flush usage events

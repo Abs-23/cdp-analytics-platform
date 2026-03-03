@@ -1,0 +1,4 @@
+# Data files — too large for GitHub
+*.csv
+*.gz
+*.zip
